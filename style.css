@@ -1,0 +1,159 @@
+
+:root {
+  --bg: #f5f7fa;
+  --card: #fff;
+  --muted: #6b7280;
+  --text: #111827;
+  --accent: #0ea5e9;
+  --danger: #ef4444;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 260px 1fr 300px;
+  gap: 20px;
+  padding: 20px;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.sidebar {
+  background: var(--card);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar h3 {
+  margin-top: 0;
+}
+
+.patient-list {
+  margin-top: 10px;
+  overflow-y: auto;
+  max-height: 80vh;
+}
+
+.patient-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.patient-item:hover {
+  background: #f0f9ff;
+}
+
+.patient-item.selected {
+  background: #e0f7ff;
+}
+
+.patient-item img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+
+.main {
+  overflow-y: auto;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.vitals {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.vital {
+  flex: 1;
+  text-align: center;
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.vital h4 {
+  margin: 0;
+  color: var(--muted);
+}
+
+.vital p {
+  margin: 6px 0 0;
+  font-weight: 600;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.profile {
+  text-align: center;
+}
+
+.profile img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.profile h2 {
+  margin: 6px 0;
+}
+
+.profile p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.lab-list {
+  margin-top: 10px;
+}
+
+.lab-item {
+  background: #f3f4f6;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+
+@media (max-width: 1000px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+}

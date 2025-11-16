@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Dashboard - Jessica Taylor</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="app">
+    <aside class="sidebar">
+      <h3>Patients</h3>
+      <div id="patientList" class="patient-list"></div>
+    </aside>
+
+   
+    <main class="main">
+      <section class="diagnosis card">
+        <h3>Diagnosis History</h3>
+        <canvas id="bpChart"></canvas>
+
+        <div id="vitals" class="vitals"></div>
+      </section>
+
+      <section class="diagnostic card">
+        <h3>Diagnostic List</h3>
+        <table id="diagnosticTable">
+          <thead>
+            <tr>
+              <th>Problem/Diagnosis</th>
+              <th>Description</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+
+      <section class="notes card">
+        <h3>Notes</h3>
+        <p>
+          This dashboard displays the medical data for <b>Jessica Taylor</b>. The
+          blood pressure chart shows systolic and diastolic trends from her
+          diagnosis history.
+        </p>
+      </section>
+    </main>
+
+    <aside class="profile card">
+      <img id="profileImg" src="" alt="Patient Photo" />
+      <h2 id="profileName">—</h2>
+      <p id="profileInfo">—</p>
+
+      <div id="contact"></div>
+
+      <h4>Lab Results</h4>
+      <div id="labResults" class="lab-list"></div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
